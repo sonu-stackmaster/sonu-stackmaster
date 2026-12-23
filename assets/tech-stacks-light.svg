@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 318" width="900" height="318" role="img" aria-label="Tech Stacks">
+  <defs>
+    <style>
+      .row-sheen {
+        animation: rowSheen 6s ease-in-out infinite;
+      }
+      @keyframes rowSheen {
+        0%, 100% { opacity: 0.82; }
+        50% { opacity: 1; }
+      }
+      .sweep {
+        stroke-dasharray: 180 720;
+        animation: ruleSweep 11s ease-in-out 1.4s infinite;
+      }
+      @keyframes ruleSweep {
+        0% { stroke-dashoffset: 180; opacity: 0; }
+        15% { opacity: 0.75; }
+        85% { opacity: 0.75; }
+        100% { stroke-dashoffset: -900; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+  <text x="2" y="20" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.1" fill="#22262a">Tech Stacks</text>
+  <line x1="0" y1="30" x2="900" y2="30" stroke="#e5e0d4" stroke-width="1"/>
+  <line x1="0" y1="30" x2="900" y2="30" stroke="#4d6950" stroke-width="1.2" class="sweep"/>
+  <rect x="0.5" y="44.5" width="899" height="273" rx="14" fill="#f6f4ef" stroke="#ddd7c9" stroke-width="1"/>
+  <text x="28" y="71.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#22262a">Frontend</text><text x="220" y="71.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#545a61" class="row-sheen" style="animation-delay: 0.00s;">React  ·  Next.js  ·  Vue.js  ·  TypeScript  ·  JavaScript</text><line x1="28" y1="89.7" x2="872" y2="89.7" stroke="#e5e0d4" stroke-width="1"/><text x="28" y="117.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#22262a">Backend</text><text x="220" y="117.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#545a61" class="row-sheen" style="animation-delay: 0.85s;">Node.js  ·  Express.js  ·  NestJS  ·  Django  ·  FastAPI  ·  GraphQL</text><line x1="28" y1="135.3" x2="872" y2="135.3" stroke="#e5e0d4" stroke-width="1"/><text x="28" y="162.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#22262a">Databases</text><text x="220" y="162.7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#545a61" class="row-sheen" style="animation-delay: 1.70s;">PostgreSQL  ·  MongoDB  ·  MySQL  ·  Redis  ·  Prisma  ·  Drizzle  ·  Elasticsearch</text><line x1="28" y1="181.0" x2="872" y2="181.0" stroke="#e5e0d4" stroke-width="1"/><text x="28" y="208.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#22262a">Cloud &amp; DevOps</text><text x="220" y="208.3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#545a61" class="row-sheen" style="animation-delay: 2.55s;">AWS (Lambda, S3, EC2, SQS, API Gateway)  ·  Docker  ·  Jenkins  ·  CI/CD  ·  GCP</text><line x1="28" y1="226.7" x2="872" y2="226.7" stroke="#e5e0d4" stroke-width="1"/><text x="28" y="254.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#22262a">AI / ML</text><text x="220" y="254.0" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#545a61" class="row-sheen" style="animation-delay: 3.40s;">OpenAI  ·  Anthropic  ·  LangChain  ·  LangGraph  ·  Pinecone  ·  Weaviate  ·  Hugging Face</text><line x1="28" y1="272.3" x2="872" y2="272.3" stroke="#e5e0d4" stroke-width="1"/><text x="28" y="299.7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#22262a">Automation &amp; Other</text><text x="220" y="299.7" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#545a61" class="row-sheen" style="animation-delay: 4.25s;">n8n  ·  Zapier  ·  Make  ·  MCP Servers  ·  WebRTC  ·  Socket.IO  ·  Twilio</text>
+</svg>

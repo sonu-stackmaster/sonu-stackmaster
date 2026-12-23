@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" role="img" aria-label="Footer — Get in touch">
+  <defs>
+    <style>
+      .wave-back-x {
+        animation: waveScrollL300 14s linear infinite;
+      }
+      .wave-mid-x {
+        animation: waveScrollR450 9s linear infinite;
+      }
+      .wave-front-x {
+        animation: waveScrollL450 12s linear infinite;
+      }
+      .wave-bob-a {
+        animation: waveBobA 5.5s ease-in-out infinite alternate;
+      }
+      .wave-bob-b {
+        animation: waveBobB 4.2s ease-in-out infinite alternate;
+      }
+      @keyframes waveScrollL300 {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-300px); }
+      }
+      @keyframes waveScrollR450 {
+        from { transform: translateX(0px); }
+        to { transform: translateX(450px); }
+      }
+      @keyframes waveScrollL450 {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-450px); }
+      }
+      @keyframes waveBobA {
+        from { transform: translateY(-2.5px); }
+        to { transform: translateY(2.5px); }
+      }
+      @keyframes waveBobB {
+        from { transform: translateY(2px); }
+        to { transform: translateY(-2px); }
+      }
+      .cta-ul {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ctaBreath 4.8s ease-in-out infinite;
+      }
+      @keyframes ctaBreath {
+        0%, 100% { transform: scaleX(0.32); opacity: 0.30; }
+        50% { transform: scaleX(1); opacity: 0.85; }
+      }
+      .sweep {
+        stroke-dasharray: 160 740;
+        animation: topSweep 12s ease-in-out 2s infinite;
+      }
+      @keyframes topSweep {
+        0% { stroke-dashoffset: 160; opacity: 0; }
+        18% { opacity: 0.65; }
+        82% { opacity: 0.65; }
+        100% { stroke-dashoffset: -900; opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+    <radialGradient id="fmist-dark" cx="50%" cy="100%" r="58%">
+      <stop offset="0%" stop-color="#8da58e" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#8da58e" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip-footer-dark">
+      <rect width="900" height="148" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-footer-dark)">
+    <rect width="900" height="148" rx="16" fill="#13171b"/>
+    <rect width="900" height="148" fill="url(#fmist-dark)"/>
+
+    <!-- Layered seamless animated horizon waves -->
+    <g class="wave-bob-a">
+      <g class="wave-back-x">
+        <path d="M -300 108 C -250 94, -200 94, -150 108 C -100 122, -50 122, 0 108 C 50 94, 100 94, 150 108 C 200 122, 250 122, 300 108 C 350 94, 400 94, 450 108 C 500 122, 550 122, 600 108 C 650 94, 700 94, 750 108 C 800 122, 850 122, 900 108 C 950 94, 1000 94, 1050 108 C 1100 122, 1150 122, 1200 108 C 1250 94, 1300 94, 1350 108 L 1350 164 L -300 164 Z" fill="#25332f" opacity="0.52"/>
+      </g>
+    </g>
+    <g class="wave-bob-b">
+      <g class="wave-mid-x">
+        <path d="M -900 116 C -825 96, -750 96, -675 116 C -600 136, -525 136, -450 116 C -375 96, -300 96, -225 116 C -150 136, -75 136, 0 116 C 75 96, 150 96, 225 116 C 300 136, 375 136, 450 116 C 525 96, 600 96, 675 116 C 750 136, 825 136, 900 116 C 975 96, 1050 96, 1125 116 C 1200 136, 1275 136, 1350 116 L 1350 164 L -900 164 Z" fill="#212d2a" opacity="0.92"/>
+        <path d="M -900 116 C -825 96, -750 96, -675 116 C -600 136, -525 136, -450 116 C -375 96, -300 96, -225 116 C -150 136, -75 136, 0 116 C 75 96, 150 96, 225 116 C 300 136, 375 136, 450 116 C 525 96, 600 96, 675 116 C 750 136, 825 136, 900 116 C 975 96, 1050 96, 1125 116 C 1200 136, 1275 136, 1350 116" fill="none" stroke="#8da58e" stroke-width="1" opacity="0.55"/>
+      </g>
+    </g>
+    <g class="wave-front-x">
+      <path d="M -450 127 C -375 111, -300 111, -225 127 C -150 143, -75 143, 0 127 C 75 111, 150 111, 225 127 C 300 143, 375 143, 450 127 C 525 111, 600 111, 675 127 C 750 143, 825 143, 900 127 C 975 111, 1050 111, 1125 127 C 1200 143, 1275 143, 1350 127 C 1425 111, 1500 111, 1575 127 C 1650 143, 1725 143, 1800 127 L 1800 164 L -450 164 Z" fill="#182022" opacity="0.96"/>
+      <path d="M -450 127 C -375 111, -300 111, -225 127 C -150 143, -75 143, 0 127 C 75 111, 150 111, 225 127 C 300 143, 375 143, 450 127 C 525 111, 600 111, 675 127 C 750 143, 825 143, 900 127 C 975 111, 1050 111, 1125 127 C 1200 143, 1275 143, 1350 127 C 1425 111, 1500 111, 1575 127 C 1650 143, 1725 143, 1800 127" fill="none" stroke="#6e8571" stroke-width="0.8" opacity="0.32"/>
+    </g>
+
+    <!-- Subtle animated top sweep -->
+    <line x1="0" y1="0.8" x2="900" y2="0.8" stroke="#98ae98" stroke-width="1.2" class="sweep"/>
+
+    <!-- Left editorial sign-off -->
+    <text x="44" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.3" fill="#ddd8ce">Have something worth building?</text>
+    <text x="44" y="75" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#6e7781">Sonu Kumar Kapar  ·  New Delhi, India</text>
+
+    <!-- Right calm clickable email cue -->
+    <text x="856" y="57" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#98ae98">Get in touch ↗</text>
+    <line x1="756" y1="65" x2="856" y2="65" stroke="#98ae98" stroke-width="1" stroke-linecap="round" class="cta-ul"/>
+    <text x="856" y="83" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" fill="#6e7781">via email</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="147" rx="15.5" fill="none" stroke="#262e36" stroke-width="1"/>
+</svg>
